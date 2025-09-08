@@ -18,9 +18,7 @@
                     <input
                         type="email"
                         id="email"
-                        name="email"
-                        
-                        autocomplete="email"
+                        name="email"                   
                         class="w-full rounded-md border border-slate-300 {{ (flashMessages && flashMessages.has('errors') && flashMessages.get('errors').name) ? 'border-red-400' : 'border-slate-300' }} px-3 py-2 text-slate-800 placeholder-slate-400 outline-none focus:ring-2 focus:ring-slate-400"
                         placeholder="seu@email.com"
                         value="{{ (old && old('email')) || '' }}"
@@ -35,8 +33,7 @@
                     <input
                         type="password"
                         id="password"
-                        name="password"
-                       
+                        name="password"                       
                         autocomplete="current-password"
                         class="w-full rounded-md border border-slate-300 {{ (flashMessages && flashMessages.has('errors') && flashMessages.get('errors').name) ? 'border-red-400' : 'border-slate-300' }} px-3 py-2 text-slate-800 placeholder-slate-400 outline-none focus:ring-2 focus:ring-slate-400"
                         placeholder="••••••••"
