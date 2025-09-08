@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      {{ title  || "Painel}}
+    </title>  
+    <script src="https://cdn.tailwindcss.com"></script>   
+    
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @stack('dumper')
+  </head>
+  <body class="min-h-screen w-screen font-sans bg-gray-600 text-gray-800 antialiased">    
+        {{{ await $slots.main() }}}
+    </div>   
+    
+ 
+</html>
